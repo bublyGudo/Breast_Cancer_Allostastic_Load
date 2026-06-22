@@ -1,49 +1,127 @@
-# History files
+# ============================================================
+# System files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+
+# ============================================================
+# Patient-level data and restricted data
+# ============================================================
+
+original_data/
+data_raw/
+raw_data/
+restricted_data/
+private_data/
+data_cleaned/
+data_cleaned_fang/
+data_intermediate/
+data_processed/
+data_internal/
+data/
+
+
+# ============================================================
+# Patient identifiers and sensitive filenames
+# ============================================================
+
+*MRN*
+*mrn*
+*patient_id*
+*patient*
+*identifier*
+*dob*
+*birth_date*
+*date_of_birth*
+*medical_record*
+*record_number*
+
+
+# ============================================================
+# Data files
+# ============================================================
+
+*.csv
+*.tsv
+*.txt
+*.xlsx
+*.xls
+*.xlsm
+*.sas7bdat
+*.dta
+*.sav
+*.rds
+*.RDS
+*.rda
+*.RData
+*.Rdata
+*.feather
+*.parquet
+*.sqlite
+*.db
+
+
+# ============================================================
+# Internal working reports
+# ============================================================
+
+allostatic_load_working_report.Rmd
+allostatic_load_working_report.html
+analysis/allostatic_load_working_report.Rmd
+analysis/allostatic_load_working_report.html
+*working*
+*internal*
+*private*
+
+
+# ============================================================
+# Old drafts / old reports
+# ============================================================
+
+Analysis for BC_AL Project.Rmd
+Breast_Cancer_Allostatic_Load.Rmd
+Breast_Cancer_Allostatic_Load.html
+Breast_Cancer_Allostatic_Load_files/
+Thesis_final_5.11.2026.docx
+
+
+# ============================================================
+# Word/PDF/PowerPoint outputs
+# ============================================================
+
+*.docx
+*.pdf
+*.pptx
+
+
+# ============================================================
+# R project and R session files
+# ============================================================
+
 .Rhistory
-.Rapp.history
-
-# Session Data files
 .RData
-.RDataTmp
-
-# User-specific files
 .Ruserdata
-
-# Example code in package build process
-*-Ex.R
-
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
-
-# RStudio files
 .Rproj.user/
+*.Rproj.user
 
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
 
-# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
-.httr-oauth
+# ============================================================
+# R Markdown intermediate files
+# ============================================================
 
-# knitr and R markdown default cache directories
-*_cache/
-/cache/
-
-# Temporary files created by R markdown
-*.utf8.md
 *.knit.md
+*.utf8.md
+*_cache/
+*_files/
+cache/
 
-# R Environment Variables
-.Renviron
 
-# pkgdown site
-docs/
+# ============================================================
+# Temporary files
+# ============================================================
 
-# translation temp files
-po/*~
-
-# RStudio Connect folder
-rsconnect/
+*.tmp
+*.temp
+~$*
